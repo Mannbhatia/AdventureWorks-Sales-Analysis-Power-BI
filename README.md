@@ -72,3 +72,8 @@ The sales data includes fields such as Order Date, Order Number, Product Key, Cu
 ## Project Purpose
 This project demonstrates practical Power BI dashboard development and business-oriented sales analysis.
 
+Sales Overview
+
+<img width="995" height="559" alt="Screenshot 2026-12-08 154053" src="https://github.com/user-attachments/assets/55b326ab-6644-40f6-9391-778151fee1d4" />
+
+
